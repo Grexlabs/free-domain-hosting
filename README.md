@@ -320,6 +320,7 @@ yourname.is-a.dev          → SaaS MVP
 | 38 | [**vercel.app**](https://vercel.com) | `yourproject.vercel.app` | Auto with deploy | Best CDN performance | Free |
 | 39 | [**netlify.app**](https://netlify.com) | `yourproject.netlify.app` | Auto with deploy | Instant deploy subdomain | Free |
 | 40 | [**pages.dev**](https://pages.cloudflare.com) | `yourproject.pages.dev` | Auto with deploy | Cloudflare edge network | Free |
+| 41 | [**Linkora**](https://linkora.top) | `yourname.nx1.lol` + 8 more pools | Web dashboard | 3 free hostnames, no card; CNAME / A / AAAA / Cloudflare Tunnel to Vercel, GitHub Pages, Netlify, Fly.io, Render, Railway, VPS, localhost | 3 free hostnames |
 
 </details>
 
