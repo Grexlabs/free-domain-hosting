@@ -636,6 +636,7 @@ curl -fsSL https://cdn.coollabs.io/coolify/install.sh | bash
 | [**ImprovMX**](https://improvmx.com) | Email forward | 25 aliases | Forward custom domain email free |
 | [**ForwardEmail**](https://forwardemail.net) | Email forward | Unlimited | Open-source, privacy-first |
 | [**Zoho Mail**](https://zoho.com/mail) | Full email hosting | 5 GB mailbox | Free custom domain email client |
+| [**Free Custom Domain Email**](https://freecustomdomain.email/) | Full email hosting | [Free public beta](https://freecustomdomain.email/api/portal/plans/): up to 10 mailboxes on one domain, 500 MB shared | Webmail, IMAP, and SMTP; requires DNS access and signup is subject to beta capacity. |
 | [**Mailersend**](https://mailersend.com) | Transactional email | 3,000 emails/mo | For app email sending |
 | [**Brevo (Sendinblue)**](https://brevo.com) | Email marketing | 300 emails/day | Newsletter + transactional |
 | [**Supabase**](https://supabase.com) | Database | 500 MB Postgres | Full Postgres + auth + storage |
